@@ -66,6 +66,10 @@ app.use("/api/cart", cartRoutes);
 const orderRoutes = require("./routes/orderRoutes");
 app.use("/api/orders", orderRoutes);
 
-app.listen(PORT, () => {
-  console.log(`JIRIS API running on port ${PORT}`);
-});
+if (process.env.NODE_ENV !== "production") {
+  app.listen(PORT, () => {
+    console.log(`JIRIS API running on port ${PORT}`);
+  });
+}
+
+module.exports = app;

@@ -4,7 +4,12 @@ const path = require("path");
 
 require("dotenv").config();
 
-const caPath = path.resolve(__dirname, "../../", process.env.DB_CA_PATH);
+const caCert = process.env.DB_CA_CERT
+  ? process.env.DB_CA_CERT.replace(/\\n/g, "\n")
+  : fs.readFileSync(
+      path.resolve(__dirname, "../../", process.env.DB_CA_PATH),
+      "utf8",
+    );
 
 const pool = new Pool({
   host: process.env.DB_HOST,
@@ -14,7 +19,7 @@ const pool = new Pool({
   password: process.env.DB_PASSWORD,
   ssl: {
     rejectUnauthorized: true,
-    ca: fs.readFileSync(caPath, "utf8"),
+    ca: caCert,
   },
 });
 

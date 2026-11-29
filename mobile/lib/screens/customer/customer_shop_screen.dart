@@ -558,7 +558,7 @@ class _ShopScreenState extends State<ShopScreen> {
           ),
           SizedBox(height: 20),
           Text(
-            'Furniture from NORD, FORMA & ATELIER.',
+            'Furniture Discovery & Shopping Platform',
             style: TextStyle(fontSize: 13, color: JirisColors.primary),
           ),
         ],
@@ -1067,7 +1067,7 @@ class _ShopScreenState extends State<ShopScreen> {
                           child: Padding(
                             padding: EdgeInsets.fromLTRB(24, 0, 24, 24),
                             child: Text(
-                              'Furniture from NORD, FORMA & ATELIER.',
+                              'Furniture Discovery & Shopping Platform',
                               style: TextStyle(
                                 fontSize: 11,
                                 color: JirisColors.primary,

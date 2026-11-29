@@ -1,7 +1,8 @@
 class ApiConfig {
   // static const String baseUrl = 'http://localhost:3663/api';
-  static const String baseUrl = 'http://192.168.1.8:3663/api';
+  // static const String baseUrl = 'http://192.168.1.8:3663/api';
   // static const String baseUrl = 'http://10.2.11.228:3663/api';
+  static const String baseUrl = 'https://jiris-backend.vercel.app/api';
 
   static const String login = '$baseUrl/auth/login';
   static const String register = '$baseUrl/auth/register';
